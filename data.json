@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-01T22:01:20.246Z",
+  "generatedAt": "2026-12-01T22:11:22.457Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -5600,9 +5600,9 @@
       "name": "SSE3 WIRELESS EARBUDS",
       "model": "SSE3",
       "brand": "Fenda",
-      "regular": 500,
-      "sale": 200,
-      "promo": true,
+      "regular": null,
+      "sale": null,
+      "promo": false,
       "warranty": "1 Year",
       "features": "",
       "link": "https://www.hisense.com.gh/shop/sse3-fenda-earbuds-wireless-e3-white-1605?page=2&category=15",
