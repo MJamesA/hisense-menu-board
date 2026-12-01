@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-01T22:11:22.457Z",
+  "generatedAt": "2026-12-01T22:31:28.814Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -391,20 +391,6 @@
       "features": "Modern Aesthetics Design | Energy Efficient Inverter Function | Multi-Dimensional Vector | Self-Cleaning Function | Fresh Air Ventilation | Cooling Capacity: 24,500 BTU | Eco-Friendly R410a Refrigerant | Turbo Cooling Mode | Auto Restart & Sleep Mode",
       "selfServiceCode": "AC018",
       "barcode": "6926597707327"
-    },
-    {
-      "acuId": "3.0HPFSACINVLUXH/CACGD",
-      "tag": "A6",
-      "category": "Air Conditioners",
-      "name": "3.0HP INVERTER FLOOR STANDING\nAIR CONDITIONER",
-      "model": "#N/A",
-      "brand": "Hisense",
-      "regular": 21000,
-      "sale": null,
-      "promo": false,
-      "warranty": "5 Years",
-      "features": "Energy Efficient Inverter Technology | Floor Standing Air Conditioner Design | Versatile Heating and Cooling Modes | Luxury TRESOR Series Aesthetic | Elegant Gold Premium Exterior Finish | Multi-Dimensional Air Distribution | Advanced Rapid Cooling Performance | Quiet and Low Noise Operation Mode | Eco-Friendly R410a Refrigerant Gas",
-      "selfServiceCode": "AC053"
     },
     {
       "acuId": "AC4.0HPINVFCH/CACHI",
@@ -7478,6 +7464,20 @@
       "features": "Energy Efficient 120W Power Consumption | Stunning QLED 4K Ultra HD Display | Advanced REGZA Engine ZR Processing | Intelligent AI 4K Upscaling Technology | Immersive Dolby Atmos and DTS X Audio | Seamless Far Field Voice Control | Integrated Apple AirPlay and Home | Versatile Digital Satellite TV Reception | Cinematic HDR Dolby Vision Support",
       "link": "https://www.hisense.com.gh/shop/totv65smqled4k-toshiba-65-smart-digital-satellite-qled-4k-television-18796",
       "selfServiceCode": "TV204"
+    },
+    {
+      "acuId": "TOTV65SMMLED4K",
+      "tag": "A6",
+      "category": "Television - Toshiba",
+      "name": "65\" SMART MINILED\n4K TELEVISION",
+      "model": "65Z770RP",
+      "brand": "Toshiba",
+      "regular": 13900,
+      "sale": null,
+      "promo": false,
+      "warranty": "5 Years",
+      "features": "High Energy Efficiency Performance | Enhanced Mini LED Backlight Tech | Sharp 4K Ultra HD Resolution | Advanced Smart Television Features | Integrated Digital Satellite Tuner | Premium Toshiba Display Engineering | Ultra Slim Modern Panel Design | Vivid Contrast and Picture Clarity | Seamless High Speed Connectivity",
+      "selfServiceCode": "TV208"
     },
     {
       "acuId": "TOTV75SMMLED4K",
