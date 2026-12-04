@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-01T22:31:28.814Z",
+  "generatedAt": "2026-12-04T12:01:19.623Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -8047,7 +8047,7 @@
       "name": "12KG FRONT LOAD DRYER\nAND WASHING MACHINE",
       "model": "WD5S1245BB",
       "brand": "Hisense",
-      "regular": 7950,
+      "regular": null,
       "sale": null,
       "promo": false,
       "warranty": "5 Years",
