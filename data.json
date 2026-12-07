@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-06T20:31:19.753Z",
+  "generatedAt": "2026-12-07T09:51:17.972Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -8326,6 +8326,22 @@
       "features": "High-Efficiency 7-Star Energy Rating | Advanced Fuzzy Logic Smart Technology | Powerful Air Dry High-Speed Function | Hygienic Tub Clean Maintenance Mode | Intelligent Self-Diagnostic System | Fully Automatic Top Loading System | Cold Valve & Deep Soak Functionality | Ultra-Quiet Noise Free Technology | Secure Child Lock & Auto Power Off",
       "link": "https://www.hisense.com.gh/shop/wt3k9032ub-9kg-fully-automatic-top-loading-washing-machine-12484?category=16",
       "selfServiceCode": "WM026",
+      "barcode": "#N/A"
+    },
+    {
+      "acuId": "6KGFLWM",
+      "tag": "A6",
+      "category": "Washing Machines",
+      "name": "6KG FRONT LOAD \nWASHING MACHINE",
+      "model": "WF1I6022BK",
+      "brand": "Hisense",
+      "regular": 3590,
+      "sale": null,
+      "promo": false,
+      "warranty": "5 Years",
+      "features": "High Energy Efficiency Inverter Motor | Compact 6kg Washing Load Capacity | Sleek Black Modern Exterior Finish | Convenient Front-Loading Design | Multiple Versatile Wash Programs | High-Speed Spin Drying Performance | Quiet and Stable Wash Operation | User-Friendly Control Panel Display | Durable and Reliable Construction",
+      "link": "https://www.hisense.com.gh/shop/wf1i6022bk-6kg-front-loading-washing-machine-20737",
+      "selfServiceCode": "WM041",
       "barcode": "#N/A"
     },
     {
