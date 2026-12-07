@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-06T20:31:17.116Z",
+  "generatedAt": "2026-12-07T11:51:16.038Z",
   "title": "SAVE WITH US",
   "accent": "teal",
   "validText": "VALID OCTOBER 2026 · INCLUSIVE OF VAT",
@@ -4172,18 +4172,6 @@
       "features": "Glossy Slim & Superior Clarity Design | 4K ULED HDR+ with Dolby Vision IQ | Cinematic Dolby Vision Atmos Surround | Apple AirPlay & Apple HomeKit Integration | In-Built High-Speed Dual-Band WiFi & LAN | Wireless Cast Feature & Bluetooth Streaming | Mobile Music Playback via TV Sound Output | Triple (3) HDMI & Dual (2) USB Connectivity | Integrated Digital TV & Multi-Source Input",
       "warranty": "5 Years",
       "imageUrl": "https://workatsel.com/api/odoo/products/6597/image"
-    },
-    {
-      "category": "HISENSE MINILED",
-      "name": "100'' SMART DIGITAL 4K \nMINI-LED TELEVISION",
-      "model": "100E80KAVS",
-      "brand": "Hisense",
-      "acuId": "100SMDSMLEDTV",
-      "regular": 36000,
-      "sale": null,
-      "features": "IMAX Enhanced High-Fidelity Experience | 4K ULED HDR+ with Dolby Vision IQ Tech | Advanced VIDAA Smart OS with Voice Control | Cinematic Dolby Vision Atmos Surround Sound | In-Built High-Speed WiFi & Bluetooth | Apple AirPlay & Apple HomeKit Integration | Quad (4) HDMI & Dual (2) USB Connectivity | Integrated Digital Satellite TV Reception Tuner",
-      "warranty": "5 Years",
-      "imageUrl": "https://workatsel.com/api/odoo/products/6734/image"
     },
     {
       "category": "AMCON DSTV",
