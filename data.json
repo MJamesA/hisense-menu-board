@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-09T17:31:18.940Z",
+  "generatedAt": "2026-12-09T17:41:21.128Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -6250,7 +6250,7 @@
       "regular": 1150,
       "sale": null,
       "promo": false,
-      "warranty": "#N/A",
+      "warranty": "1 Year",
       "features": "Energy Efficient Power Management | Up To 20-Hour Battery Playtime | Powerful Big Sound Audio System | IP67 Water and Dust Proof Protection | Wireless Auracast Multi Speaker Link | ConnectLife App Smart Integration | Convenient Hands-Free Call Answering | Integrated FM Radio Tuner | Plug and Play USB Media Playback",
       "selfServiceCode": "SS061"
     },
@@ -6264,7 +6264,7 @@
       "regular": 1690,
       "sale": null,
       "promo": false,
-      "warranty": "#N/A",
+      "warranty": "1 Year",
       "features": "Energy Efficient Power Management | Up To 24-Hour Battery Playtime | IP67 Water and Dustproof Protection | Integrated Built-In Power Bank | High-Impact Bass Boost Technology | Wireless Auracast Multi Speaker Link | Dynamic Ambient LED Light Modes | Integrated FM Radio Tuner | Plug and Play USB Media Playback",
       "selfServiceCode": "SS062"
     },
@@ -6278,7 +6278,7 @@
       "regular": 2690,
       "sale": null,
       "promo": false,
-      "warranty": "#N/A",
+      "warranty": "1 Year",
       "features": "Energy Efficient Power Management | Up To 24-Hour Battery Playtime | IP67 Water and Dustproof Protection | Integrated Built-In Power Bank | Wireless Auracast Multi Speaker Link | ConnectLife App Smart Integration | Microphone and Guitar Inputs | Integrated FM Radio Tuner | Plug and Play USB Media Playback",
       "selfServiceCode": "SS063"
     },
