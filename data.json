@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-09T17:41:21.128Z",
+  "generatedAt": "2026-12-09T17:51:17.448Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -6244,7 +6244,7 @@
       "acuId": "SSHS40FLEXBOOM",
       "tag": "A6",
       "category": "Sound Systems",
-      "name": "FLEXBOOM\nPORTABLE BLUETOOTH SPEAKER",
+      "name": "FLEXBOOM PORTABLE\nBLUETOOTH SPEAKER",
       "model": "FLEXBOOM",
       "brand": "Hisense",
       "regular": 1150,
@@ -6258,7 +6258,7 @@
       "acuId": "SSHS70WEBOOM",
       "tag": "A6",
       "category": "Sound Systems",
-      "name": "WEBOOM\nPORTABLE BLUETOOTH SPEAKER",
+      "name": "WEBOOM PORTABLE\nBLUETOOTH SPEAKER",
       "model": "WEBOOM",
       "brand": "Hisense",
       "regular": 1690,
@@ -6272,7 +6272,7 @@
       "acuId": "SSHS130VOYAGEBOOM",
       "tag": "A6",
       "category": "Sound Systems",
-      "name": "VOYAGEBOOM\nPORTABLE BLUETOOTH SPEAKER",
+      "name": "VOYAGEBOOM PORTABLE\nBLUETOOTH SPEAKER",
       "model": "VOYAGEBOOM",
       "brand": "Hisense",
       "regular": 2690,
