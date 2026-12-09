@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-09T16:11:17.816Z",
+  "generatedAt": "2026-12-09T17:21:19.238Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -6239,45 +6239,6 @@
       "warranty": "3 Years",
       "features": "Powerful Dual 12 Inch Subwoofers | High Performance 650 W Big Power | Advanced Humanization Control Design | Professional Speaker Painting Finish | Versatile Dual System Control Panel | Dual Bluetooth and TWS Connectivity | Integrated Karaoke and XLR Output | Clear LED Display with USB and SD | Coverage for up to 1500 Square Meters",
       "selfServiceCode": "SS060"
-    },
-    {
-      "acuId": "SSHS40FLEXBOOM",
-      "tag": "A6",
-      "category": "Sound Systems",
-      "name": "PORTABLE BLUETOOTH SPEAKER",
-      "model": "FLEXBOOM",
-      "brand": "Hisense",
-      "regular": null,
-      "sale": null,
-      "promo": false,
-      "warranty": "1 Year",
-      "features": "Energy Efficient Power Management | Up To 20-Hour Battery Playtime | Powerful Big Sound Audio System | IP67 Water and Dust Proof Protection | Wireless Auracast Multi Speaker Link | ConnectLife App Smart Integration | Convenient Hands-Free Call Answering | Integrated FM Radio Tuner | Plug and Play USB Media Playback"
-    },
-    {
-      "acuId": "SSHS70WEBOOM",
-      "tag": "A6",
-      "category": "Sound Systems",
-      "name": "PORTABLE BLUETOOTH SPEAKER",
-      "model": "WEBOOM",
-      "brand": "Hisense",
-      "regular": null,
-      "sale": null,
-      "promo": false,
-      "warranty": "1 Year",
-      "features": "Energy Efficient Power Management | Up To 24-Hour Battery Playtime | IP67 Water and Dustproof Protection | Integrated Built-In Power Bank | High-Impact Bass Boost Technology | Wireless Auracast Multi Speaker Link | Dynamic Ambient LED Light Modes | Integrated FM Radio Tuner | Plug and Play USB Media Playback"
-    },
-    {
-      "acuId": "SSHS130VOYAGEBOOM",
-      "tag": "A6",
-      "category": "Sound Systems",
-      "name": "PORTABLE BLUETOOTH SPEAKER",
-      "model": "VOYAGEBOOM",
-      "brand": "Hisense",
-      "regular": null,
-      "sale": null,
-      "promo": false,
-      "warranty": "1 Year",
-      "features": "Energy Efficient Power Management | Up To 24-Hour Battery Playtime | IP67 Water and Dustproof Protection | Integrated Built-In Power Bank | Wireless Auracast Multi Speaker Link | ConnectLife App Smart Integration | Microphone and Guitar Inputs | Integrated FM Radio Tuner | Plug and Play USB Media Playback"
     },
     {
       "acuId": "TST1000S",
