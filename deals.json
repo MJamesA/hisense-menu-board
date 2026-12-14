@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-07T11:51:16.038Z",
+  "generatedAt": "2026-12-14T17:51:16.235Z",
   "title": "SAVE WITH US",
   "accent": "teal",
   "validText": "VALID OCTOBER 2026 · INCLUSIVE OF VAT",
@@ -2423,7 +2423,7 @@
           "model": "HT SATURN",
           "brand": "Hisense",
           "acuId": "SSHTSATURN",
-          "regular": 5250,
+          "regular": 5800,
           "sale": null,
           "features": "Advanced Wireless Subwoofer System | Dual (2) High-Speed HDMI Inputs | HDMI Output with ARC Support | Precision Crystal-Clear Audio Output | Seamless Bluetooth Audio Streaming | High-Fidelity Optical Digital Input | Plug & Play USB Media Playback | Universal Aux-In (3.5mm) Connectivity | Multi-Source Smart Audio Switching",
           "warranty": "3 Years"
@@ -2456,7 +2456,7 @@
           "model": "PR160",
           "brand": "Hisense",
           "acuId": "SSPR160",
-          "regular": 1700,
+          "regular": 1990,
           "sale": null,
           "features": "Powerful 160W High-Output Audio | Up To 12-Hour Extended Battery Life | Dynamic RGB Multi-Color LED Lights | Advanced Wireless Bluetooth Connectivity | High-Impact Bass Boost Technology | Smart USB Media Playback & Device Charging | Integrated Karaoke & Microphone Support | Universal Aux-In (3.5mm) Connectivity | Rugged Design for Outdoor Gatherings",
           "warranty": "3 Years"
@@ -3334,10 +3334,10 @@
         {
           "category": "Washing Machines",
           "name": "9KG TOP LOAD \nWASHING MACHINE",
-          "model": "WT3K9032UB",
+          "model": "#N/A",
           "brand": "Hisense",
           "acuId": "9KGTLWMB",
-          "regular": 3400,
+          "regular": null,
           "sale": null,
           "features": "High-Efficiency 7-Star Energy Rating | Advanced Fuzzy Logic Smart Technology | Powerful Air Dry High-Speed Function | Hygienic Tub Clean Maintenance Mode | Intelligent Self-Diagnostic System | Fully Automatic Top Loading System | Cold Valve & Deep Soak Functionality | Ultra-Quiet Noise Free Technology | Secure Child Lock & Auto Power Off",
           "warranty": "5 Years"
