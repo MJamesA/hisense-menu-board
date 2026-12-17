@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-17T17:11:18.714Z",
+  "generatedAt": "2026-12-17T19:21:24.351Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -8388,10 +8388,10 @@
       "tag": "A6",
       "category": "Washing Machines",
       "name": "9KG TOP LOAD \nWASHING MACHINE",
-      "model": "#N/A",
+      "model": "WT3K9032UB",
       "brand": "Hisense",
-      "regular": null,
-      "sale": null,
+      "regular": 3400,
+      "sale": 2390,
       "promo": true,
       "warranty": "5 Years",
       "features": "High-Efficiency 7-Star Energy Rating | Advanced Fuzzy Logic Smart Technology | Powerful Air Dry High-Speed Function | Hygienic Tub Clean Maintenance Mode | Intelligent Self-Diagnostic System | Fully Automatic Top Loading System | Cold Valve & Deep Soak Functionality | Ultra-Quiet Noise Free Technology | Secure Child Lock & Auto Power Off",
