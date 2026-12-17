@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-15T09:07:39.153Z",
+  "generatedAt": "2026-12-17T13:11:21.841Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -4523,7 +4523,7 @@
       "name": "C40 MOBILE PHONE",
       "model": "AM-C40",
       "brand": "Amcon",
-      "regular": 580,
+      "regular": null,
       "sale": null,
       "promo": false,
       "warranty": "1 Year",
@@ -4538,7 +4538,7 @@
       "name": "C40 MOBILE PHONE",
       "model": "AM-C40",
       "brand": "Amcon",
-      "regular": 580,
+      "regular": null,
       "sale": null,
       "promo": false,
       "warranty": "1 Year",
