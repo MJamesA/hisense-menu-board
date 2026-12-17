@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-17T13:11:21.841Z",
+  "generatedAt": "2026-12-17T16:31:17.704Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -419,6 +419,20 @@
       "warranty": "5 Years",
       "features": "High Energy Efficiency Inverter System | Powerful Cooling and Heating Performance | Versatile Floor or Ceiling Installation | Advanced 4.0HP Operating Capacity | Broad Airflow Distribution Technology | Precision Smart Temperature Control | Durable and Professional Build Quality | Whisper Quiet Operation Mode | Eco-friendly R410A Refrigerant",
       "link": "https://www.hisense.com.gh/shop/4-0-hp-inverter-floor-ceiling-cool-heat-air-conditioner-17014"
+    },
+    {
+      "acuId": "AC4.0HPINVCC/HCACHI",
+      "tag": "A6",
+      "category": "Air Conditioners",
+      "name": "4.0HP INVERTER - COOLING \n& HEATING CASSETTE AC",
+      "model": "AUC-36UTR2SNKA",
+      "brand": "Hisense",
+      "regular": 22000,
+      "sale": null,
+      "promo": false,
+      "warranty": "5 Years",
+      "features": "High Energy Efficiency Inverter System | Cooling and Heating Functionality | Advanced 4-way Air Distribution | Sleek Compact Cassette Design | Quiet and Balanced Airflow Performance | Rapid Temperature Control Technology | Smart Inverter Power Management | Powerful 4.0HP Operational Capacity | Eco-friendly R410A Refrigerant",
+      "link": "https://www.hisense.com.gh/shop/2-5hp-inverter-with-cooling-heating-cassette-air-conditioner-hisense-17020"
     },
     {
       "acuId": "4.5HPFAC",
