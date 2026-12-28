@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-28T02:51:19.260Z",
+  "generatedAt": "2026-12-28T03:21:18.397Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -4602,29 +4602,31 @@
       "tag": "A8",
       "category": "Small Items",
       "name": "E72 MOBILE PHONE",
-      "model": "E72",
+      "model": "#N/A",
       "brand": "Hisense",
-      "regular": 1300,
-      "sale": 900,
+      "regular": null,
+      "sale": null,
       "promo": true,
       "warranty": "1 Year",
       "features": "",
       "link": "https://www.hisense.com.gh/shop/hs-e72-hisense-mobile-phone-hs-e72-13152?category=13",
-      "selfServiceCode": "MP021"
+      "selfServiceCode": "MP021",
+      "barcode": "#N/A"
     },
     {
       "acuId": "HS-E72",
       "tag": "A6",
       "category": "Mobile Phones",
       "name": "E72 MOBILE PHONE",
-      "model": "E72",
+      "model": "#N/A",
       "brand": "Hisense",
-      "regular": 1300,
-      "sale": 900,
+      "regular": null,
+      "sale": null,
       "promo": true,
       "warranty": "1 Year",
       "features": "Latest Android 16 Operating System | Large 6.52” HD+ Sleek Design Display | Massive 128GB ROM & 6GB RAM Memory | All-Day 5000mAh High-Capacity Battery | High-Speed 4G LTE Reliable Network | Secure Side Fingerprint Smart Unlock | Dual SIM Support for Easy Connectivity | Built-in Screen Record & Flashlight | Stylish Modern Blue Color Finish",
-      "selfServiceCode": "MP021"
+      "selfServiceCode": "MP021",
+      "barcode": "#N/A"
     },
     {
       "acuId": "HS-H50 ZOOM",
@@ -5066,16 +5068,16 @@
       "tag": "A6",
       "category": "Microwave oven",
       "name": "20L WHITE MICROWAVE \nGRILL MECHANCIAL CONTROL",
-      "model": "H20MOWP1HG",
+      "model": "#N/A",
       "brand": "Hisense",
-      "regular": 950,
-      "sale": 690,
+      "regular": null,
+      "sale": null,
       "promo": true,
       "warranty": "1 Year",
       "features": "Compact 20L Space-Saving Capacity | 700 Watts Energy Efficient Performance | Sleek White Finish with Pull Handle Door | Premium Mirror Glass Door | Dual Combination Grill Function | 5 Variable Power Level Settings | Precision Mechanical Control System | Dedicated Defrost Technology | Integrated 35-Minute Safety Timer",
       "link": "https://www.hisense.com.gh/shop/20lmomc-wghw-20l-microwave-oven-mechanical-control-with-grill-handle-white-9144?category=76",
       "selfServiceCode": "MW011",
-      "barcode": "6976866171731"
+      "barcode": "#N/A"
     },
     {
       "acuId": "20LMOMC-WHS",
