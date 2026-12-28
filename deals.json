@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-28T02:51:16.886Z",
+  "generatedAt": "2026-12-28T03:21:16.357Z",
   "title": "SAVE WITH US",
   "accent": "teal",
   "validText": "VALID OCTOBER 2026 · INCLUSIVE OF VAT",
@@ -1910,11 +1910,11 @@
         {
           "category": "Mobile Phones",
           "name": "E72 MOBILE PHONE",
-          "model": "E72",
+          "model": "#N/A",
           "brand": "Hisense",
           "acuId": "HS-E72",
-          "regular": 1300,
-          "sale": 900,
+          "regular": null,
+          "sale": null,
           "features": "Latest Android 16 Operating System | Large 6.52” HD+ Sleek Design Display | Massive 128GB ROM & 6GB RAM Memory | All-Day 5000mAh High-Capacity Battery | High-Speed 4G LTE Reliable Network | Secure Side Fingerprint Smart Unlock | Dual SIM Support for Easy Connectivity | Built-in Screen Record & Flashlight | Stylish Modern Blue Color Finish",
           "warranty": "1 Year"
         },
@@ -2014,11 +2014,11 @@
         {
           "category": "Microwave oven",
           "name": "20L WHITE MICROWAVE \nGRILL MECHANCIAL CONTROL",
-          "model": "H20MOWP1HG",
+          "model": "#N/A",
           "brand": "Hisense",
           "acuId": "20LMOMC-WGHW",
-          "regular": 950,
-          "sale": 690,
+          "regular": null,
+          "sale": null,
           "features": "Compact 20L Space-Saving Capacity | 700 Watts Energy Efficient Performance | Sleek White Finish with Pull Handle Door | Premium Mirror Glass Door | Dual Combination Grill Function | 5 Variable Power Level Settings | Precision Mechanical Control System | Dedicated Defrost Technology | Integrated 35-Minute Safety Timer",
           "warranty": "1 Year"
         },
