@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-18T15:11:24.016Z",
+  "generatedAt": "2026-12-28T02:31:20.065Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -382,15 +382,15 @@
       "tag": "A6",
       "category": "Air Conditioners",
       "name": "3.0HP FLOOR STANDING\nAIR CONDITIONER",
-      "model": "KFR-72LW/C200N-X1",
+      "model": "#N/A",
       "brand": "Hisense",
       "regular": null,
       "sale": null,
-      "promo": false,
+      "promo": true,
       "warranty": "5 Years",
       "features": "Modern Aesthetics Design | Energy Efficient Inverter Function | Multi-Dimensional Vector | Self-Cleaning Function | Fresh Air Ventilation | Cooling Capacity: 24,500 BTU | Eco-Friendly R410a Refrigerant | Turbo Cooling Mode | Auto Restart & Sleep Mode",
       "selfServiceCode": "AC018",
-      "barcode": "6926597707327"
+      "barcode": "#N/A"
     },
     {
       "acuId": "3.0HPFSACINVLUXH/CACGD",
@@ -666,32 +666,32 @@
       "tag": "A7",
       "category": "Blenders",
       "name": "HANDHELD MIXER\n450W",
-      "model": "M450XG",
+      "model": "#N/A",
       "brand": "Gorenje",
       "regular": null,
       "sale": null,
-      "promo": false,
+      "promo": true,
       "warranty": "1 Year",
       "features": "Quiet & Powerful 450W DC Motor | Precision 5-Speed Power Regulator | Versatile Chopper & Whisk Attachments | Stainless Steel Beaters & Dough Hooks | Easy-to-Use Push Button Tool Eject | Lightweight Ergonomic Handheld Design | Multi-Purpose Beating & Kneading Set",
       "link": "https://www.hisense.com.gh/shop/bm450xg-gorenje-handheld-mixer-450w-14278",
       "selfServiceCode": "BL015",
-      "barcode": "3838782693410"
+      "barcode": "#N/A"
     },
     {
       "acuId": "BM500DC",
       "tag": "A7",
       "category": "Blenders",
       "name": "HANDHELD MIXER\n500W",
-      "model": "M500DC",
+      "model": "#N/A",
       "brand": "Gorenje",
       "regular": null,
       "sale": null,
-      "promo": false,
+      "promo": true,
       "warranty": "1 Year",
       "features": "Ultra-Silent High-Torque 500W DC Motor | Precision 5-Speed Power Regulator | Turbo Boost & Pulse Functionality | Pro-Grade Stainless Steel Dough Hooks | High-Efficiency Wire Whisk Attachments | Versatile Beating, Whipping & Kneading | Lightweight Ergonomic Comfort Handle",
       "link": "https://www.hisense.com.gh/shop/bm500dc-gorenje-handheld-mixer-500w-4293?page=4&category=12",
       "selfServiceCode": "BL004",
-      "barcode": "3838782513411"
+      "barcode": "#N/A"
     },
     {
       "acuId": "BM550DC",
@@ -2555,15 +2555,16 @@
       "tag": "A6",
       "category": "Amcon White Goods",
       "name": "138L DOUBLE DOOR \nTOP MOUNT FRIDGE",
-      "model": "ARFT-142",
+      "model": "#N/A",
       "brand": "Amcon",
-      "regular": 2600,
-      "sale": 1800,
+      "regular": null,
+      "sale": null,
       "promo": true,
       "warranty": "5 Years",
       "features": "Energy Efficient Technology | Sleek Silver Exterior Finish | Eco-Friendly R600A Refrigerant | Top-Mounted Freezer Section | Transparent Storage Shelving | Space-Saving Recessed Handle | Adjustable Leveling Feet | Manual Temperature Control | High-Visibility Interior Design",
       "link": "https://www.hisense.com.gh/shop/138l-bottom-mount-refrigerator-14231?category=82",
-      "selfServiceCode": "FR048"
+      "selfServiceCode": "FR048",
+      "barcode": "#N/A"
     },
     {
       "acuId": "150LRFGS",
@@ -2870,16 +2871,16 @@
       "tag": "A6",
       "category": "Refrigerator",
       "name": "302L DOUBLE DOOR FRIDGE",
-      "model": "RD-39DR4SA",
+      "model": "#N/A",
       "brand": "Hisense",
       "regular": null,
       "sale": null,
-      "promo": false,
+      "promo": true,
       "warranty": "5 Years",
       "features": "Double Door Fridge-Freezer | Modern Top-Mounted Freezer Layout | Energy Efficient & Cost-Saving System | Bright & Clear Interior LED Lighting | Dual Grip & Recessed Handle Design | Durable & Flexible Glass Shelves | Sleek & Modern Silver Exterior Finish | Eco-Friendly R600a Gas | Reliable Manual Defrost Technology",
       "link": "https://www.hisense.com.gh/shop/302lrfgs-302l-refrigerator-silver-1395?category=14",
       "selfServiceCode": "FR017",
-      "barcode": "6921727034007"
+      "barcode": "#N/A"
     },
     {
       "acuId": "305LRFGS",
