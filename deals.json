@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-17T19:21:20.360Z",
+  "generatedAt": "2026-12-28T02:31:17.301Z",
   "title": "SAVE WITH US",
   "accent": "teal",
   "validText": "VALID OCTOBER 2026 · INCLUSIVE OF VAT",
@@ -994,11 +994,11 @@
         {
           "category": "Refrigerators",
           "name": "138L DOUBLE DOOR \nTOP MOUNT FRIDGE",
-          "model": "ARFT-142",
+          "model": "#N/A",
           "brand": "Amcon",
           "acuId": "AM138LTFGSS",
-          "regular": 2600,
-          "sale": 1800,
+          "regular": null,
+          "sale": null,
           "features": "Energy Efficient Technology | Sleek Silver Exterior Finish | Eco-Friendly R600A Refrigerant | Top-Mounted Freezer Section | Transparent Storage Shelving | Space-Saving Recessed Handle | Adjustable Leveling Feet | Manual Temperature Control | High-Visibility Interior Design",
           "warranty": "5 Years"
         },
@@ -4891,7 +4891,7 @@
     {
       "category": "Blenders",
       "name": "HANDHELD MIXER\n500W",
-      "model": "M500DC",
+      "model": "#N/A",
       "brand": "Gorenje",
       "acuId": "BM500DC",
       "regular": null,
