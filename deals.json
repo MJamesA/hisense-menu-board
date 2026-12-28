@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-28T02:41:18.756Z",
+  "generatedAt": "2026-12-28T02:51:16.886Z",
   "title": "SAVE WITH US",
   "accent": "teal",
   "validText": "VALID OCTOBER 2026 · INCLUSIVE OF VAT",
@@ -3345,11 +3345,11 @@
         {
           "category": "Washing Machines",
           "name": "10KG TOP LOAD \nWASHING MACHINE",
-          "model": "WMA10KGTT",
+          "model": "#N/A",
           "brand": "Amcon",
           "acuId": "WMA10KGTL",
-          "regular": 4500,
-          "sale": 3150,
+          "regular": null,
+          "sale": null,
           "features": "Elegant & Modern Dark Gray Finish | Advanced Fuzzy Logic Smart Technology | Intuitive Digital Touch Screen Control | Durable Waterproof IPX4 Protection | Precision Cold Solenoid Intake Valve | Powerful Air Dry High-Speed Function | Ultra-Quiet Noise Free Technology | Fully Automatic Top Loading System | Secure Child Lock Safety Protection",
           "warranty": "3 Years"
         },
@@ -4368,14 +4368,14 @@
     {
       "category": "Washing Machines",
       "name": "12KG FRONT LOAD DRYER\nAND WASHING MACHINE",
-      "model": "WD5S1245BB",
+      "model": "#N/A",
       "brand": "Hisense",
       "acuId": "12KGFLWMWD",
       "regular": null,
       "sale": null,
       "features": "Massive 12kg Wash & 8kg Dryer Combined Capacity | Intelligent Auto-Dosing Detergent & Softener System | Smart WiFi Connectivity with ConnectLife App | High-Efficiency Ultra-Quiet Inverter Drive System | Premium Digital Touch Screen Command Center | High-Performance Built-in Water Heater System | Instant Pause & Add \"Forgotten Cloth\" Function | Integrated Safety Child Lock Protection System | Fully Automated Front-Loading Wash & Dry Cycle",
       "warranty": "5 Years",
-      "imageUrl": "https://workatsel.com/api/odoo/products/6620/image"
+      "imageUrl": ""
     },
     {
       "category": "Washing Machines",
@@ -5089,7 +5089,7 @@
     {
       "category": "Small Items",
       "name": "SSE3 WIRELESS EARBUDS",
-      "model": "SSE3",
+      "model": "#N/A",
       "brand": "Fenda",
       "acuId": "SSE3",
       "regular": null,
