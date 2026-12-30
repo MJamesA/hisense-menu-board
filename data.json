@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-30T11:41:17.272Z",
+  "generatedAt": "2026-12-30T15:21:20.311Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -1917,6 +1917,20 @@
       "features": "Energy Efficient Rapid Heating System | Spacious 5.7L Cooking Capacity | Advanced Digital LED Touch Panel | Rapid 360 Degree Hot Air Circulation | Smart Automatic Preset Cooking Modes | Precision Time and Temp Adjustment | Healthy Low Fat Frying Technology",
       "link": "https://www.hisense.com.gh/shop/h06afbk1s5-air-fryer-5-7l-digital-h06afbk1s5-hisense-19453",
       "selfServiceCode": "EC038"
+    },
+    {
+      "acuId": "ECAF63BK3H",
+      "tag": "A7",
+      "category": "Electric Cooker",
+      "name": "6.3L DIGITAL\nAIR FRYER",
+      "model": "H06AFBK1S3",
+      "brand": "Hisense",
+      "regular": null,
+      "sale": null,
+      "promo": false,
+      "warranty": "1 Year",
+      "features": "Energy Efficient Rapid Heating System | Spacious 6.3L Air Fryer Capacity | Advanced Digital LED Touch Panel | Rapid 360 Degree Hot Air Circulation | Smart Automatic Preset Cooking Modes | Precision Time and Temp Adjustment | Healthy Low Fat Frying Technology",
+      "selfServiceCode": "EC044"
     },
     {
       "acuId": "ECAF67S3H",
