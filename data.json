@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-30T11:01:17.632Z",
+  "generatedAt": "2026-12-30T11:41:17.272Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -1900,7 +1900,8 @@
       "sale": null,
       "promo": false,
       "warranty": "1 Year",
-      "features": "Energy Efficient Rapid Heating System | Spacious 5.5L Air Fryer Capacity | Durable Mechanical Control Dials | Versatile Modes for Convenient Cooking | recision Time and Temperature Settings | Sleek and Modern Stylish Finish | Robust Design Built for Daily Use"
+      "features": "Energy Efficient Rapid Heating System | Spacious 5.5L Air Fryer Capacity | Durable Mechanical Control Dials | Versatile Modes for Convenient Cooking | recision Time and Temperature Settings | Sleek and Modern Stylish Finish | Robust Design Built for Daily Use",
+      "selfServiceCode": "EC042"
     },
     {
       "acuId": "ECAF57S5H",
@@ -2006,7 +2007,8 @@
       "sale": null,
       "promo": false,
       "warranty": "1 Year",
-      "features": "Energy Efficient Rapid Heating System | Spacious 8.0L Dual Heat Capacity | Dual Heat Uniform Cooking Technology | Precision Digital Touch Control Panel | Rapid 360 Degree Hot Air Circulation | Precision Time and Temp Adjustment | Healthy Low Fat Frying Technology"
+      "features": "Energy Efficient Rapid Heating System | Spacious 8.0L Dual Heat Capacity | Dual Heat Uniform Cooking Technology | Precision Digital Touch Control Panel | Rapid 360 Degree Hot Air Circulation | Precision Time and Temp Adjustment | Healthy Low Fat Frying Technology",
+      "selfServiceCode": "EC043"
     },
     {
       "acuId": "ECAF86S5H",
