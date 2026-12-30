@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-28T03:21:18.397Z",
+  "generatedAt": "2026-12-30T11:01:17.632Z",
   "products": [
     {
       "acuId": "AC1.0HPINVACAMCON",
@@ -1890,6 +1890,19 @@
       "barcode": "6033000881205"
     },
     {
+      "acuId": "ECAF55S2H",
+      "tag": "A7",
+      "category": "Electric Cooker",
+      "name": "5.5L MECHANICAL\nAIR FRYER",
+      "model": "H06AFBK1S2",
+      "brand": "Hisense",
+      "regular": null,
+      "sale": null,
+      "promo": false,
+      "warranty": "1 Year",
+      "features": "Energy Efficient Rapid Heating System | Spacious 5.5L Air Fryer Capacity | Durable Mechanical Control Dials | Versatile Modes for Convenient Cooking | recision Time and Temperature Settings | Sleek and Modern Stylish Finish | Robust Design Built for Daily Use"
+    },
+    {
       "acuId": "ECAF57S5H",
       "tag": "A7",
       "category": "Electric Cooker",
@@ -1981,6 +1994,19 @@
       "link": "https://www.hisense.com.gh/shop/h08afbk1s1-air-fryer-8-0l-mechanical-19298",
       "selfServiceCode": "EC028",
       "barcode": "6976866170697"
+    },
+    {
+      "acuId": "ECAF80DHS4H",
+      "tag": "A7",
+      "category": "Electric Cooker",
+      "name": "8.0L DUAL HEAT\nDIGITAL AIR FRYER",
+      "model": "H08AFBK1S4",
+      "brand": "Hisense",
+      "regular": null,
+      "sale": null,
+      "promo": false,
+      "warranty": "1 Year",
+      "features": "Energy Efficient Rapid Heating System | Spacious 8.0L Dual Heat Capacity | Dual Heat Uniform Cooking Technology | Precision Digital Touch Control Panel | Rapid 360 Degree Hot Air Circulation | Precision Time and Temp Adjustment | Healthy Low Fat Frying Technology"
     },
     {
       "acuId": "ECAF86S5H",
